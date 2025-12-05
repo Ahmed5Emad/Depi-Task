@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+    --primary-color: #FF5733;
+    /* Example primary color */
+    --font-poppins: 'Poppins', sans-serif;
+}
+
+h2,
+h3 {
+    display: inline;
+    color: white;
+    font-family: var(--font-poppins);
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h2:hover,
+h3:hover {
+    color: var(--primary-color);
+}
+
+.active {
+    color: var(--primary-color);
+}
+
+h1 {
+    color: white;
+    font-family: var(--font-poppins);
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.offer {
+    font-size: 96px;
+
+}
+
+.catagory {
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+
+}
+
+.text-overlay {
+    margin-left: -150px;
+    /* Adjust this value for horizontal overlap */
+    margin-top: 0px;
+    /* Adjust this value for vertical overlap */
+
+    /* IMPORTANT: Use z-index to ensure it sits on top */
+    z-index: 2;
+}
+
+h4 {
+    color: white;
+    font-family: var(--font-poppins);
+    font-size: 48px;
+    font-weight: 400;
+}
+
+#item {
+    display: flex;
+    background-color: #FF5733;
+    width: fit;
+    height: 285px;
+    padding: 0 10px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
